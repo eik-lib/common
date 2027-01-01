@@ -1,3 +1,10 @@
+## [5.2.3](https://github.com/eik-lib/common/compare/v5.2.2...v5.2.3) (2027-01-01)
+
+
+### Bug Fixes
+
+* **deps:** update dependency ajv to v8.21.0 ([#491](https://github.com/eik-lib/common/issues/491)) ([9f23d57](https://github.com/eik-lib/common/commit/9f23d5782d116deebffaf87d9d19274ac49b4680))
+
 ## [5.2.2](https://github.com/eik-lib/common/compare/v5.2.1...v5.2.2) (2026-11-03)
 
 
